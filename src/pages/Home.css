@@ -1,0 +1,278 @@
+/* =========================================================
+   Home.css — Modern & Clean (Gradient Biru + Glassmorphism)
+   Pasangkan dengan Home.jsx
+   ========================================================= */
+
+* { box-sizing: border-box; }
+
+.home-wrapper {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at -10% -20%, #dbeafe 0%, transparent 60%),
+    radial-gradient(900px 500px at 110% 10%, #ede9fe 0%, transparent 55%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+  padding-bottom: 100px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  color: #0f172a;
+}
+
+/* ---------- HERO ---------- */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 24px 56px;
+  color: #fff;
+  background:
+    linear-gradient(135deg, #1d4ed8 0%, #2563eb 45%, #3b82f6 100%);
+  border-bottom-left-radius: 32px;
+  border-bottom-right-radius: 32px;
+  box-shadow: 0 20px 40px -20px rgba(37, 99, 235, 0.45);
+}
+
+.hero-bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.blob-1 {
+  width: 280px; height: 280px;
+  background: #60a5fa;
+  top: -80px; right: -60px;
+}
+.blob-2 {
+  width: 220px; height: 220px;
+  background: #a78bfa;
+  bottom: -100px; left: -40px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-hello {
+  margin: 0 0 4px;
+  font-size: 14px;
+  opacity: 0.85;
+  letter-spacing: 0.4px;
+}
+.hero-name {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+}
+.hero-sub {
+  margin: 8px 0 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+.wave {
+  display: inline-block;
+  transform-origin: 70% 70%;
+  animation: wave 2.4s ease-in-out infinite;
+}
+@keyframes wave {
+  0%,60%,100% { transform: rotate(0deg); }
+  10% { transform: rotate(14deg); }
+  20% { transform: rotate(-8deg); }
+  30% { transform: rotate(14deg); }
+  40% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+}
+
+.hero-avatar {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform .2s ease, background .2s ease;
+}
+.hero-avatar:hover { transform: scale(1.05); background: rgba(255,255,255,0.28); }
+
+/* ---------- CARDS ---------- */
+.card {
+  max-width: 1100px;
+  margin: -24px auto 20px;
+  padding: 22px;
+  border-radius: 20px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow:
+    0 10px 30px -12px rgba(15, 23, 42, 0.08),
+    0 2px 6px -2px rgba(15, 23, 42, 0.04);
+}
+
+.section-head { margin-bottom: 16px; }
+.section-head.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.section-head h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.section-sub {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #64748b;
+}
+.link-all {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2563eb;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.link-all:hover { color: #1d4ed8; }
+
+/* ---------- COURIER GRID ---------- */
+.courier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+@media (max-width: 720px) {
+  .courier-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 420px) {
+  .courier-grid { grid-template-columns: 1fr; }
+}
+
+.courier-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 12px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: #0f172a;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  cursor: pointer;
+}
+.courier-item:hover {
+  transform: translateY(-3px);
+  border-color: #bfdbfe;
+  box-shadow: 0 12px 24px -12px rgba(37, 99, 235, 0.25);
+}
+
+.courier-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 72px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  box-shadow: 0 6px 14px -6px rgba(0,0,0,0.25);
+}
+
+.courier-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+/* ---------- HISTORY ---------- */
+.history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.history-empty {
+  padding: 24px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+.history-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.history-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -16px rgba(15,23,42,0.25);
+}
+.history-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+.history-info { min-width: 0; }
+.history-resi {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: 0.2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.history-date {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #64748b;
+}
+.history-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.status-on_delivery { background: #dbeafe; color: #1d4ed8; }
+.status-delivered   { background: #dcfce7; color: #15803d; }
+.status-pending     { background: #fef3c7; color: #b45309; }
+.status-failed      { background: #fee2e2; color: #b91c1c; }
+
+/* ---------- RESPONSIVE TWEAKS ---------- */
+@media (max-width: 480px) {
+  .hero-name { font-size: 24px; }
+  .card { margin-left: 12px; margin-right: 12px; padding: 18px; }
+}
